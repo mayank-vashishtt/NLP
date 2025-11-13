@@ -1,0 +1,63 @@
+https://colab.research.google.com/drive/1oL4ZVmUgxjit_H2amUiCXdp6dWE3NlCd?usp=sharing
+
+
+computer cant understand human language directly
+it only understands binary code (0s and 1s)
+NLP helps bridge this gap by converting human language into a format that computers can process and analyze
+
+data wrangling on words, to feed it to ML models
+
+temporal data --> sequence of words? or time series data?
+
+
+NLP use case:
+scam detection in emails
+autocomplete in search engines
+summarization of articles
+alexa; voice assitant 
+NLP systems 
+google translate 
+NLP in GRE;
+grammaly 
+
+
+for placement this NLP is imp module along with openCV 
+
+handwritting recognition -- semeis network 
+speech recongnition -- 
+
+
+have to take a kaggle tutorial --- IMP 
+how to pull out data from twitter using API? 
+understand the kaggle code 
+
+tokenization ?
+
+word level split
+.split() --- split by space -- problem -- punctuation marks?
+
+regex is hard -- difficult to construct and understand
+
+nltk library -- natural language toolkit
+word_tokenize() -- handles punctuation marks also 
+
+sentence level split / tokenization
+split('. ') -- problem -- abbreviations Mr. Dr. U.S.A.
+nltk.sent_tokenize() -- handles these cases better
+
+
+removing stop words
+tweet2 = re.sub(r'^RT[\s]+', '', tweet) -- remove RT
+tweet2 = re.sub(r'https?:\/\/.*[\r\n]*', '', tweet2) -- remove hyperlinks
+tweet2 = re.sub(r'#', '', tweet2) -- remove hashtag symbol
+
+
+
+
+tweet tokenizer  -- this handles emojis, hashtags, mentions better -- special for twitter data
+from nltk.tokenize import TweetTokenizer
+tknzr = TweetTokenizer()
+tokens = tknzr.tokenize(tweet)
+
+import english stop words list from nltk
+

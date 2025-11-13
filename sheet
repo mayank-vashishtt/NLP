@@ -1,0 +1,58 @@
+NLP = Natural Language Processing
+
+It’s a field of Artificial Intelligence (AI) that helps machines understand, 
+interpret, and respond to human language (text or speech).
+
+Basically — NLP makes computers able to read, hear, and talk like humans.
+
+Where does it fit in ML?
+NLP is a subset of Machine Learning (ML).
+In ML, we train models to find patterns from data.
+In NLP, that data is language — like sentences, emails, tweets, etc.
+
+So, NLP uses ML algorithms (and deep learning) to make sense of text and speech.
+
+
+Example to understand: 
+
+Imagine this sentence:
+“I love ChatGPT, it’s awesome!”
+
+An NLP system will:
+Read the sentence (as raw text)
+Tokenize → split into words: [I, love, ChatGPT, it’s, awesome]
+Understand meaning → “positive sentiment”
+Output → e.g. “Sentiment = Positive”
+
+
+Common tasks NLP does ... ${NLP_usecase.png}
+
+-----------------------------------------------------------------------------
+
+
+How it works (simplified)? 
+
+Text -->  Numbers:
+Since ML models work with numbers, NLP first converts text into vectors (numeric form).
+
+Methods:
+Bag of Words
+TF-IDF
+Word Embeddings (like Word2Vec, GloVe)
+Transformers (like BERT, GPT)
+
+Model learns patterns:
+Using ML or Deep Learning (like RNNs, LSTMs, Transformers)
+
+Model predicts or generates:
+It can answer questions, summarize, translate, etc.
+
+-----------------------------------------------------------------------------
+
+Real-world Examples of NLP
+
+Google Translate → language translation
+Siri / Alexa → speech understanding
+ChatGPT → text generation and understanding
+Grammarly → grammar correction
+Email Spam Filter → classifies spam

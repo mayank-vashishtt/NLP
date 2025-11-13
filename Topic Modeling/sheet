@@ -1,0 +1,55 @@
+glove research ppr 
+notebookLM ? 
+
+question ppr from research ppr of today 
+
+LDA algorithms ?
+
+generative models --- models that can generate new content or data that is similar to the training data
+examples:
+1. GPT-3 (Generative Pre-trained Transformer 3) by OpenAI
+2. DALL-E by OpenAI
+3. StyleGAN by NVIDIA
+4. MusicLM by Google
+5. T5 (Text-to-Text Transfer Transformer) by Google 
+
+usecase of topic modelling ?
+1. Document Clustering
+2. Topic Discovery
+3. Content Recommendation
+4. Trend Analysis
+5. Sentiment Analysis Enhancement
+6. Information Retrieval
+7. Customer Feedback Analysis
+8. Market Research
+9. Social Media Analysis
+10. Academic Research
+
+what is word cloud ? 
+A word cloud is a visual representation of text data, typically used to depict the most prominent words or phrases within a body of text. 
+The size of each word in the cloud indicates its frequency or importance, with larger words representing higher frequency or significance. 
+Word clouds are often used in text analysis, data visualization, and to quickly convey the main themes or topics present in a document or dataset.
+
+
+jeff@amazon.com ----
+
+
+https://colab.research.google.com/drive/1dx60rWEs7MqWu8ibvmc0cccMPVfPuE8x?usp=sharing
+
+
+pratical in collab -- 
+
+one question on NDA 
+
+
+
+LDA 
+mac
+is like a machine which have 4 labours 
+
+topic to word 
+document to topic 
+
+
+
+in exam example will be given, and then tell how it will works in LDA 
